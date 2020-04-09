@@ -1,0 +1,8 @@
+.. Djecrety documentation master file, created on Tue Feb 12, 2019.
+
+Welcome to Djecrety's documentation!
+==================================
+
+* Introduction
+* Getting Started
+* Usage
