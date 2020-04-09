@@ -1,7 +1,6 @@
 .. Djecrety documentation master file, created on Tue Feb 12, 2019.
 
-Welcome to Djecrety's documentation!
-==================================
+**Welcome to Djecrety's documentation!**
 
 * `Introduction <https://github.com/mrouhi13/djecrety/wiki/Introduction>`_
 * `Getting Started <https://github.com/mrouhi13/djecrety/wiki/Getting_Started>`_
