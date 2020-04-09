@@ -3,6 +3,6 @@
 Welcome to Djecrety's documentation!
 ==================================
 
-* Introduction
-* Getting Started
-* Usage
+* `Introduction <https://github.com/mrouhi13/djecrety/wiki/Home>`_
+* `Getting Started <https://github.com/mrouhi13/djecrety/wiki/Getting_Started>`_
+* `Usage <https://github.com/mrouhi13/djecrety/wiki/Usage>`_
