@@ -1,17 +1,17 @@
-Available Commands
--------------------
+Basics
+------
+
+**Available Commands**
 
 * djecrety
 
-Supported Python versions
--------------------------
+**Supported Python versions**
 
 * Python 3.6
 * Python 3.7
 * Python 3.8
 
-Supported Django versions
--------------------------
+**Supported Django versions**
 
 * Django 2.x
 * Django 3.0
